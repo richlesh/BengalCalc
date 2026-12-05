@@ -39,4 +39,4 @@ npm run dist:all           # All platforms sequentially
 - `generate_license_key.py` — standalone Python script for license key generation (standard library only)
 
 ## Persisted Data
-- Settings file: `~/.bengalcalc-settings.json` (written by main process via `fs` module)
+- Settings file: `~/.config/glowingcat/bengalcalc-settings.json` (written by main process via `fs` module)

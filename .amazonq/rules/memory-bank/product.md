@@ -9,7 +9,7 @@ BengalCalc is a bare-bones cross-platform desktop application template built wit
 ## Key Features
 
 ### Settings Window
-- Save/load settings to `~/.bengalcalc-settings.json`
+- Save/load settings to `~/.config/glowingcat/bengalcalc-settings.json`
 - Ready for app-specific settings to be added
 
 ### License Key Validation
